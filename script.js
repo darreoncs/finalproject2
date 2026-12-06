@@ -58,9 +58,6 @@ function showFeatured() {
     document.getElementById("heroDescription").textContent =
         featured.description;
 
-    document.getElementById("hero").style.backgroundImage =
-        `linear-gradient(90deg, #141218 15%, rgba(20,18,24,0.4)),
-        url("${featured.poster}")`;
 
     document.getElementById("moreInfo").disabled = false;
 
